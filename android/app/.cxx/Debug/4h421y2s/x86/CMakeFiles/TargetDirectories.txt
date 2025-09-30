@@ -1,0 +1,12 @@
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/CMakeFiles/appmodules.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/CMakeFiles/edit_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/CMakeFiles/rebuild_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnreanimated_autolinked_build/CMakeFiles/react_codegen_rnreanimated.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnreanimated_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnreanimated_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnworklets_autolinked_build/CMakeFiles/react_codegen_rnworklets.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnworklets_autolinked_build/CMakeFiles/edit_cache.dir
+/Users/nagasainathreddy/Desktop/kcl_v1/kcl-v1/android/app/.cxx/Debug/4h421y2s/x86/rnworklets_autolinked_build/CMakeFiles/rebuild_cache.dir
