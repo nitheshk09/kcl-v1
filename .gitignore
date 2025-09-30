@@ -1,0 +1,42 @@
+# Node modules
+node_modules/
+
+# React Native
+ios/build/
+android/app/build/
+android/build/
+*.keystore
+
+# Metro bundler cache
+.expo/
+.expo-shared/
+.expo-cache/
+.expo-packager-cache/
+.expo/packager-cache/
+.expo/web-build/
+.expo/ios/
+.expo/android/
+.expo/ios/build/
+.expo/android/build/
+.expo/ios/Pods/
+.expo/android/.gradle/
+.expo/android/.idea/
+.expo/android/.settings/
+.expo/android/.cxx/
+.expo/android/.externalNativeBuild/
+.expo/android/.local/
+.expo/android/.DS_Store
+
+# Misc
+*.log
+*.lock
+.env
+.env.*
+.DS_Store
+
+# macOS
+*.DS_Store
+
+# IDE
+.vscode/
+.idea/
